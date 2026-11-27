@@ -1,6 +1,0 @@
-"embeddings_ext_bge.py": Convert internal or reference descriptions to vectors or embeddings.
-
-"embeddings_int_bge.py": Convert external descriptions or standardize them to vectors or embeddings.
-
-"update_famil_ext_bge.py": Standardize external descriptions that are not yet standardized. The description in the relational database is taken and, through metadata, its representation in the vector database is found. This vector is then compared with other reference descriptions to apply the standardization of the closest match. 
-   

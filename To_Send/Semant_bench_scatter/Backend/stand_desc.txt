@@ -1,0 +1,14 @@
+The process of standardizing descriptions. 
+Both internal descriptions (those to be standardized) 
+and external reference descriptions are initially 
+stored in a relational database. Each description is 
+then converted into a vector representation, or embedding, 
+using deep language models for natural language processing (BGE-M3 LLM model). 
+These embeddings are stored in a vector database alongside metadata—including origin, 
+classification codes, and contextual information—that enables traceability 
+throughout the pipeline. Internal and external embeddings are compared using 
+cosine similarity, with predefined thresholds determining which description pairs 
+are considered semantically equivalent. Matching descriptions that exceed the threshold 
+are unified through the standardization process by assigning shared metadata, such as 
+common classification codes. The final output consists of a standardized description set, 
+ensuring consistency across similar concepts within the document system.
